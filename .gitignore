@@ -1,0 +1,30 @@
+# Зависимости
+node_modules/
+
+# Скачанные аудиофайлы в папке downloads
+downloads/*.mp3
+downloads/*.webm
+downloads/*.m4a
+downloads/*.opus
+downloads/*.ogg
+downloads/*.wav
+downloads/*.flac
+
+# Но сохраняем саму папку downloads
+!downloads/.gitkeep
+
+# Бинарник yt-dlp
+yt-dlp
+yt-dlp.exe
+
+# Временные файлы yt-dlp
+*-player-script.js
+
+# Логи
+*.log
+npm-debug.log*
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
